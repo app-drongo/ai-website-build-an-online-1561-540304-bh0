@@ -1,0 +1,1 @@
+export { default as Productgrid } from './Productgrid'
